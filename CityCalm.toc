@@ -1,0 +1,6 @@
+## Interface: 11507
+## Title: CityCalm
+## Notes: Turns down spell effects and hides NPC yells (world buff callouts) in capital cities.
+## Version: 1.0
+## SavedVariables: CityCalmDB
+CityCalm.lua
