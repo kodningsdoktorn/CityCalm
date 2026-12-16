@@ -4,40 +4,51 @@ A small World of Warcraft addon for **WoW: Forever** (and other Classic clients)
 
 ## What it does
 
-When you enter a capital city (Stormwind, Ironforge, Darnassus, Orgrimmar, Thunder Bluff, Undercity, plus Exodar, Silvermoon and Shattrath where they exist):
+When you enter a capital city you have chosen:
 
+- Sets Spell Density to its lowest level (most likely to hide the lightning, not yet confirmed in game)
 - Turns weather effects off
-- Sets Spell Density to its lowest level
 - Sets Particle Density and Projected Textures to their lowest levels
 - Hides NPC yells (such as world buff callouts) from chat
 
-When you leave, your own settings are restored exactly, and NPC yells show again. If you log out or crash inside a city, your settings are restored the next time you log in elsewhere.
+When you leave, your own settings are restored exactly and NPC yells show again. If you log out or crash inside a city, your settings are restored the next time you log in elsewhere.
 
-Spell Density is the setting most likely to hide the lightning, but this has not been confirmed in game.
+## Options
+
+Open the options with `/citycalm`, or Esc → Options → AddOns → CityCalm. Every option takes effect immediately.
+
+| Option | What it does |
+| --- | --- |
+| Enable CityCalm | Turns the whole addon on or off |
+| Hide NPC yells in chat | Hides callouts from chat while you are in a chosen city |
+| Show a chat message when settings change | Prints a line when effects are turned down or restored |
+| Spell Density / Weather / Particle Density / Projected Textures | Choose which settings are turned down |
+| Cities | Choose which capitals CityCalm is active in (all are on by default) |
 
 ## Commands
 
-- `/citycalm` turns the addon on or off
+- `/citycalm` opens the options
+- `/citycalm toggle` turns CityCalm on or off
 - `/citycalm yells` turns yell hiding on or off
+- `/citycalm help` lists the commands
 
 ## Install
 
-Download this repository (Code → Download ZIP), unzip it, and put the folder in your AddOns folder, named `CityCalm`, for example:
+1. On the repository page, click Code → Download ZIP.
+2. Unzip it and rename the folder from `CityCalm-main` to `CityCalm`.
+3. Move the folder into your AddOns folder, for example:
 
-```
-World of Warcraft/_classic_era_/Interface/AddOns/CityCalm/
-```
+   ```
+   World of Warcraft/_classic_era_/Interface/AddOns/CityCalm/
+   ```
 
-If the addon shows as "out of date" on the character screen, tick "Load out-of-date AddOns".
+4. Restart the game. If CityCalm shows as "out of date" on the character screen, tick "Load out-of-date AddOns".
 
-## Customize
+## Known limits
 
-Edit the `CITY_SETTINGS` table at the top of `CityCalm.lua` to change which settings are lowered and how far.
-
-## Notes
-
-- Only chat text is hidden; speech bubbles and voiced lines are not.
-- All NPC yells are hidden while in a capital, not only world buff callouts.
+- Only chat text is hidden. Speech bubbles and voiced lines are not; you can turn speech bubbles off in the game's Interface options (this applies everywhere).
+- All NPC yells are hidden while in a chosen city, not only world buff callouts.
+- Changing graphics settings can cause a short hitch when you enter or leave a city.
 
 ## License
 
